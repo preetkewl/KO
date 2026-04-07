@@ -8,6 +8,10 @@ android {
     namespace = "com.bluu.myapplication"
     compileSdk = 36
 
+    buildFeatures {
+        viewBinding = true
+    }
+
     defaultConfig {
         applicationId = "com.bluu.myapplication"
         minSdk = 24
@@ -56,6 +60,9 @@ dependencies {
     implementation(libs.rxjava)
     implementation(libs.rxandroid)
     implementation(libs.swiperefreshlayout)
+    implementation(libs.androidx.activity.ktx)
+    implementation(libs.androidx.lifecycle.viewmodel.ktx)
+
     testImplementation(libs.mockito)
     testImplementation(libs.junit)
     androidTestImplementation(libs.androidx.junit)

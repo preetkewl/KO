@@ -11,11 +11,11 @@ class ListViewModel : ViewModel() {
     val countryLoadError = MutableLiveData<Boolean>()
 
     fun refresh() {
-        fetchData();
+        fetchData()
     }
 
     private fun fetchData() {
-        loading.value = true;
+        loading.value = true
 
         val mockData = listOf<Country>(
             Country("Country A"),
@@ -36,7 +36,7 @@ class ListViewModel : ViewModel() {
 
         countryList.value = mockData
         countryLoadError.value = false
-        loading.value = false;
+        loading.value = false
 
     }
 
